@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @WominicDalters
-- 👀 I’m interested in Cybersecurity and Game Development
-- 🌱 I’m currently learning Computer Science at University as well as linux and Penetration Testing
-- 💞️ I’m looking to collaborate on Projects related to Pen Testing and Game Development
-- 📫 Reach me at my instagram, dominic_walters03, or my email, dominicbdcwalters@gmail.com
+- 👀 I’m interested in cybersecurity, software development and game development
+- 🌱 I’m currently studying Computing Science in University whilest working through TryHackMe's Pen Testing path and soon, Hack the Box
+- 💞️ I’m looking to collaborate on projects related to pen testing, software development and game development
+- 📫 Reach me at my email, dominicbdcwalters@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: The longest forced checkmate in chess is 549 moves!
 
