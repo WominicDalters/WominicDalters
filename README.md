@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @WominicDalters
 - 👀 I’m interested in cybersecurity, software development and game development
-- 🌱 I’m currently studying Computing Science in University whilest working through TryHackMe's Pen Testing path and soon, Hack the Box
-- 💞️ I’m looking to collaborate on projects related to pen testing, software development and game development
+- 🌱 I recently graduated from Computing Science in University and I'm currently working through The Odin Project.
+- 💞️ I’m looking to collaborate on projects related to Front-End Web Development, and Game Development
 - 📫 Reach me at my email, dominicbdcwalters@gmail.com
 - 😄 Pronouns: He/Him
 - ⚡ Fun fact: The longest forced checkmate in chess is 549 moves!
